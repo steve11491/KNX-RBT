@@ -1,0 +1,7 @@
+﻿model,variant,quant,threads,n_utts,audio_h,ref_chars,errors,cer,rtf,first_tok_ms_median,chunk_ms_p50,chunk_ms_p99,cpu_rtf,model_mb,ws_delta_mb
+zipformer-small-zh-en-2023-02-16,root,fp32,1,300,0.42,4333,264,0.0609,0.063,59,19.5,24.5,0.0652,109.9,
+zipformer-small-zh-en-2023-02-16,root,fp32,2,1500,2.11,21938,1230,0.0561,0.252,315,43.5,354.5,0.0,109.9,
+zipformer-small-zh-en-2023-02-16,root,fp32,2,300,0.42,4333,264,0.0609,0.047,44,14.5,17.5,0.1961,109.9,
+zipformer-small-zh-en-2023-02-16,root,fp32,2,60,0.08,845,52,0.0615,0.195,313,43.5,228.5,0.0,109.9,
+zipformer-small-zh-en-2023-02-16,root,fp32,4,300,0.42,4333,264,0.0609,0.047,45,14.5,16.5,0.4956,109.9,
+zipformer-small-zh-en-2023-02-16,root,int8,2,1500,2.11,21938,14640,0.6673,0.096,89,22.5,167.5,0.0,47.4,

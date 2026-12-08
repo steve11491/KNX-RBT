@@ -1,0 +1,4 @@
+a4a0313cde0a933e0e01a451f77de0a23d6c942f4694af5bb7f40b9dc38143fe   data_aishell.tgz  # *data_aishell.tgz
+bcfafa955b7facc5bff50a3c0a69c1676b9e1261b74f2e605bb5645acb9ca343   mobvoi_hotword_dataset.tgz  # *mobvoi_hotword_dataset.tgz
+b6b83fcf038fc73337bf2a9dcf23c38a0c2f989aa8d87dd389efca99b5e5b432   mobvoi_hotword_dataset_resources.tgz  # *mobvoi_hotword_dataset_resources.tgz
+1a6749854456e9402bc7295767937367afed1327799a5e1df0ed64baa5f77409   resource_aishell.tgz  # *resource_aishell.tgz

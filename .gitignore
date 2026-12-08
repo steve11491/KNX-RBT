@@ -1,0 +1,43 @@
+# ===== 数据集（下载源见 02_POC模型验证/datasets/README.md）=====
+02_POC模型验证/datasets/
+!02_POC模型验证/datasets/README.md
+
+# ===== 模型权重（下载源见 02_POC模型验证/models/README.md）=====
+02_POC模型验证/models/
+!02_POC模型验证/models/README.md
+
+# ===== 可再生音频样本（bench 脚本可重新生成）=====
+02_POC模型验证/results/tts_samples/
+02_POC模型验证/results/kws_selfcheck_wavs/
+
+# ===== Python 环境与缓存 =====
+.venv/
+02_POC模型验证/.venv/
+__pycache__/
+*.pyc
+
+# ===== 03RK3588：seaships/YOLO 工具链遗留（仅本地保留）=====
+03RK3588/demo/
+03RK3588/models/
+03RK3588/official_ref/
+03RK3588/scripts/
+03RK3588/board_out_check.png
+03RK3588/board_test_check.jpg
+03RK3588/out_fp16_board.png
+
+# ===== 第三方大目录（NDK / rknn_model_zoo 第三方库）=====
+03RK3588/third_party/android-ndk-r27c/
+03RK3588/third_party/android-ndk-r27c-windows.zip
+03RK3588/third_party/mz_3rdparty/
+
+# ===== tools：标准工具链与设备数据（下载源见 tools/README.md）=====
+tools/platform-tools/
+tools/scrcpy/
+tools/android-build/
+tools/*.zip
+tools/adb_transfer_test*.txt
+tools/rk3588_asr/*
+!tools/rk3588_asr/smoke_manifest.jsonl
+
+# ===== 工作区元数据 =====
+.workbuddy/

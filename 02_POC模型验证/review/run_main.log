@@ -1,0 +1,56 @@
+原 int8 结果文件 1500 条；本次抽样 300 条，20 个说话人，sherpa_onnx 2.0.3
+参考文本交叉核对：300 条中与原脚本 ref 不一致 0 条
+
+=== fp32_all_t1_c0.32: enc=fp32 dec=fp32 join=fp32 threads=1 chunk=0.32 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.065
+  → fp32_all_t1_c0.32: N=300 ref_chars=4333 CER=0.0609 (S=249 D=12 I=3) hyp/ref 长度比=1.00 空输出=0 hyp为ref前缀=165
+
+=== int8_all_t1_c0.32: enc=int8 dec=int8 join=int8 threads=1 chunk=0.32 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.038
+  → int8_all_t1_c0.32: N=300 ref_chars=4333 CER=0.6647 (S=522 D=2336 I=22) hyp/ref 长度比=0.47 空输出=0 hyp为ref前缀=62
+
+=== int8_all_t2_c0.32: enc=int8 dec=int8 join=int8 threads=2 chunk=0.32 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.032
+  → int8_all_t2_c0.32: N=300 ref_chars=4333 CER=0.6647 (S=522 D=2336 I=22) hyp/ref 长度比=0.47 空输出=0 hyp为ref前缀=62
+
+=== int8_all_t1_c0.64: enc=int8 dec=int8 join=int8 threads=1 chunk=0.64 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.039
+  → int8_all_t1_c0.64: N=300 ref_chars=4333 CER=0.6647 (S=522 D=2336 I=22) hyp/ref 长度比=0.47 空输出=0 hyp为ref前缀=62
+
+=== int8_all_t1_whole: enc=int8 dec=int8 join=int8 threads=1 chunk=0.0 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.039
+  → int8_all_t1_whole: N=300 ref_chars=4333 CER=0.6647 (S=522 D=2336 I=22) hyp/ref 长度比=0.47 空输出=0 hyp为ref前缀=62
+
+=== int8enc_fp32decjoin_t1: enc=int8 dec=fp32 join=fp32 threads=1 chunk=0.32 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.055
+  → int8enc_fp32decjoin_t1: N=300 ref_chars=4333 CER=0.0598 (S=246 D=10 I=3) hyp/ref 长度比=1.00 空输出=0 hyp为ref前缀=167
+
+=== fp32enc_int8decjoin_t1: enc=fp32 dec=int8 join=int8 threads=1 chunk=0.32 tail=0.3 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.047
+  → fp32enc_int8decjoin_t1: N=300 ref_chars=4333 CER=0.6571 (S=537 D=2286 I=24) hyp/ref 长度比=0.48 空输出=0 hyp为ref前缀=56
+
+=== int8_all_t1_c0.32_v64: enc=int8 dec=int8 join=int8 threads=1 chunk=0.32 tail=0.3 variant=64 | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.025
+  → int8_all_t1_c0.32_v64: N=300 ref_chars=4333 CER=0.6751 (S=506 D=2405 I=14) hyp/ref 长度比=0.45 空输出=0 hyp为ref前缀=62
+
+=== int8_all_t1_c0.32_v96: enc=int8 dec=int8 join=int8 threads=1 chunk=0.32 tail=0.3 variant=96 | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.021
+  → int8_all_t1_c0.32_v96: N=300 ref_chars=4333 CER=0.6967 (S=469 D=2533 I=17) hyp/ref 长度比=0.42 空输出=0 hyp为ref前缀=63
+
+=== int8_all_t1_c0.32_tail0.66: enc=int8 dec=int8 join=int8 threads=1 chunk=0.32 tail=0.66 variant=root | 共 300 条，已完成 0，待测 300
+    wall RTF(含读盘)=0.041
+  → int8_all_t1_c0.32_tail0.66: N=300 ref_chars=4333 CER=0.6647 (S=522 D=2336 I=22) hyp/ref 长度比=0.47 空输出=0 hyp为ref前缀=62
+
+================ 汇总 ================
+配置                                 CER     S     D     I    长度比   空   前缀
+fp32_all_t1_c0.32               0.0609   249    12     3   1.00   0  165
+int8_all_t1_c0.32               0.6647   522  2336    22   0.47   0   62
+int8_all_t2_c0.32               0.6647   522  2336    22   0.47   0   62
+int8_all_t1_c0.64               0.6647   522  2336    22   0.47   0   62
+int8_all_t1_whole               0.6647   522  2336    22   0.47   0   62
+int8enc_fp32decjoin_t1          0.0598   246    10     3   1.00   0  167
+fp32enc_int8decjoin_t1          0.6571   537  2286    24   0.48   0   56
+int8_all_t1_c0.32_v64           0.6751   506  2405    14   0.45   0   62
+int8_all_t1_c0.32_v96           0.6967   469  2533    17   0.42   0   63
+int8_all_t1_c0.32_tail0.66      0.6647   522  2336    22   0.47   0   62
+EXIT=0

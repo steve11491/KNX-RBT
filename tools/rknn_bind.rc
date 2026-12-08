@@ -1,0 +1,9 @@
+service rknn_bind_mount /system/bin/sh /data/local/tmp/rknn_bind_mount.sh
+    class main
+    user root
+    group root
+    oneshot
+    disabled
+
+on post-fs-data
+    start rknn_bind_mount
