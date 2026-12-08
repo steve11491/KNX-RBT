@@ -26,7 +26,7 @@
 │   ├── datasets/README.md    数据集下载源（数据不入库）
 │   └── models/README.md      模型下载源（权重不入库）
 ├── 03RK3588/                 RKNN 运行库与板端工具（说明见其 README）
-└── tools/                    RK3588 评测辅助脚本与设备配置
+└── tools/                    RK3588 评测辅助脚本、设备配置与 APK 构建工程
 ```
 
 ## 快速复现

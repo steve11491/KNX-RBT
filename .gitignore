@@ -33,7 +33,23 @@ __pycache__/
 # ===== tools：标准工具链与设备数据（下载源见 tools/README.md）=====
 tools/platform-tools/
 tools/scrcpy/
-tools/android-build/
+tools/android-build/*
+!tools/android-build/README.md
+!tools/android-build/src1121/
+tools/android-build/src1121/*
+!tools/android-build/src1121/android/
+tools/android-build/src1121/android/*
+!tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/
+tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/.gradle/
+tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/build/
+tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/local.properties
+tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/jniLibs/**/*.so
+tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/assets/*
+!tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/assets/sherpa-onnx-rk3588-15-seconds-paraformer-zh-2023-03-28/
+tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/assets/sherpa-onnx-rk3588-15-seconds-paraformer-zh-2023-03-28/*
+!tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/assets/sherpa-onnx-rk3588-15-seconds-paraformer-zh-2023-03-28/README.md
+!tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/assets/sherpa-onnx-rk3588-15-seconds-paraformer-zh-2023-03-28/tokens.txt
+!tools/android-build/src1121/android/SherpaOnnxSimulateStreamingAsr/app/src/main/assets/sherpa-onnx-rk3588-15-seconds-paraformer-zh-2023-03-28/test_wavs/
 tools/*.zip
 tools/adb_transfer_test*.txt
 tools/rk3588_asr/*
