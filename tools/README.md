@@ -15,8 +15,23 @@
 
 ## 设备配置（已入库）
 
+**RK3588 板机**：整机 KD-01A070E（4G+64G），板卡型号 ZC-3588A，Android 12 userdebug。
+
+**ADB 以太网连接**（板机与 PC 同网段，USB 调试已开启，无需 USB 数据线）：
+
+```bat
+adb connect 10.17.16.254:5555
+adb devices
+:: 文件传输
+adb push "C:\path\file.txt" /sdcard/Download/
+adb pull /sdcard/Download/file.txt "C:\path\"
+```
+
+- 板机地址 **`10.17.16.254`**，ADB TCP 端口 `5555`（参考 PC 侧地址 10.17.19.92/21）
+- 一键连接：`rk3588_connect.bat`（连接 + devices 列表 + 传输命令示例）；投屏：`rk3588_screen.bat`（scrcpy `-s 10.17.16.254:5555`）
+- 设备互联、NPU 条件确认的完整过程见 `../02_POC模型验证/report/RK3588_NPU语音识别加速验证总结.md` §一
+
 - `init.rknn_server.combined*.rc`、`rknn_bind.rc`、`rknn_bind_mount.sh`：板端 rknn_server 自启动与驱动节点挂载配置（Android 12 userdebug）
-- `rk3588_connect.bat`：以太网 ADB 连接；`rk3588_screen.bat`：投屏
 
 ## 本地工具链（不入库，下载源）
 
