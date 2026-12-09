@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-09",
+  "recommended_stage": "stage_12db",
+  "threshold": 0.25,
+  "training_steps_per_stage": 100,
+  "cumulative_steps_final": 400,
+  "positive_base_utterances": 36,
+  "positive_augmented_examples": 2736,
+  "negative_examples": 40,
+  "negative_seconds": 157.76,
+  "datasets_included": false,
+  "production_accepted": false,
+  "evaluation_scope": "synthetic_development_source_groups_held_out",
+  "limitations": [
+    "Development data used for checkpoint and stage selection",
+    "Background assets may overlap training and development",
+    "Distances are uncalibrated simulations",
+    "Sequential stages differ in both data and cumulative optimization steps",
+    "No independent real-speaker product test is available"
+  ],
+  "stages": [
+    {
+      "threshold": 0.25,
+      "positive_examples": 2736,
+      "negative_hours": 0.043822222222222214,
+      "positive_hits": 2203,
+      "negative_examples": 40,
+      "false_activation_events": 0,
+      "recall_on_reviewed_synthetic": 0.8051900584795322,
+      "false_activation_events_per_hour_on_reviewed_candidates": 0.0,
+      "real_product_acceptance": false,
+      "false_activations_limit_per_hour": null,
+      "source_group_held_out": true,
+      "by_expected": {
+        "小诺小诺": {
+          "positive_examples": 1368,
+          "hits": 1047,
+          "recall": 0.7653508771929824
+        },
+        "康伴康伴": {
+          "positive_examples": 1368,
+          "hits": 1156,
+          "recall": 0.8450292397660819
+        }
+      },
+      "by_scene": {
+        "crowd": {
+          "positive_examples": 648,
+          "hits": 516,
+          "recall": 0.7962962962962963
+        },
+        "market": {
+          "positive_examples": 648,
+          "hits": 517,
+          "recall": 0.7978395061728395
+        },
+        "original": {
+          "positive_examples": 36,
+          "hits": 30,
+          "recall": 0.8333333333333334
+        },
+        "quiet": {
+          "positive_examples": 108,
+          "hits": 94,
+          "recall": 0.8703703703703703
+        },
+        "tv": {
+          "positive_examples": 648,
+          "hits": 548,
+          "recall": 0.845679012345679
+        },
+        "white": {
+          "positive_examples": 648,
+          "hits": 498,
+          "recall": 0.7685185185185185
+        }
+      },
+      "by_distance_m_simulated": {
+        "1": {
+          "positive_examples": 900,
+          "hits": 781,
+          "recall": 0.8677777777777778
+        },
+        "3": {
+          "positive_examples": 900,
+          "hits": 716,
+          "recall": 0.7955555555555556
+        },
+        "5": {
+          "positive_examples": 900,
+          "hits": 676,
+          "recall": 0.7511111111111111
+        },
+        "None": {
+          "positive_examples": 36,
+          "hits": 30,
+          "recall": 0.8333333333333334
+        }
+      },
+      "by_snr_db": {
+        "12": {
+          "positive_examples": 864,
+          "hits": 628,
+          "recall": 0.7268518518518519
+        },
+        "18": {
+          "positive_examples": 864,
+          "hits": 711,
+          "recall": 0.8229166666666666
+        },
+        "24": {
+          "positive_examples": 864,
+          "hits": 740,
+          "recall": 0.8564814814814815
+        },
+        "None": {
+          "positive_examples": 144,
+          "hits": 124,
+          "recall": 0.8611111111111112
+        }
+      },
+      "stage": "pretrained"
+    },
+    {
+      "threshold": 0.25,
+      "positive_examples": 2736,
+      "negative_hours": 0.043822222222222214,
+      "positive_hits": 2616,
+      "negative_examples": 40,
+      "false_activation_events": 0,
+      "recall_on_reviewed_synthetic": 0.956140350877193,
+      "false_activation_events_per_hour_on_reviewed_candidates": 0.0,
+      "real_product_acceptance": false,
+      "false_activations_limit_per_hour": null,
+      "source_group_held_out": true,
+      "by_expected": {
+        "小诺小诺": {
+          "positive_examples": 1368,
+          "hits": 1289,
+          "recall": 0.9422514619883041
+        },
+        "康伴康伴": {
+          "positive_examples": 1368,
+          "hits": 1327,
+          "recall": 0.9700292397660819
+        }
+      },
+      "by_scene": {
+        "crowd": {
+          "positive_examples": 648,
+          "hits": 618,
+          "recall": 0.9537037037037037
+        },
+        "market": {
+          "positive_examples": 648,
+          "hits": 622,
+          "recall": 0.9598765432098766
+        },
+        "original": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        },
+        "quiet": {
+          "positive_examples": 108,
+          "hits": 104,
+          "recall": 0.9629629629629629
+        },
+        "tv": {
+          "positive_examples": 648,
+          "hits": 626,
+          "recall": 0.9660493827160493
+        },
+        "white": {
+          "positive_examples": 648,
+          "hits": 610,
+          "recall": 0.941358024691358
+        }
+      },
+      "by_distance_m_simulated": {
+        "1": {
+          "positive_examples": 900,
+          "hits": 872,
+          "recall": 0.9688888888888889
+        },
+        "3": {
+          "positive_examples": 900,
+          "hits": 866,
+          "recall": 0.9622222222222222
+        },
+        "5": {
+          "positive_examples": 900,
+          "hits": 842,
+          "recall": 0.9355555555555556
+        },
+        "None": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        }
+      },
+      "by_snr_db": {
+        "12": {
+          "positive_examples": 864,
+          "hits": 805,
+          "recall": 0.9317129629629629
+        },
+        "18": {
+          "positive_examples": 864,
+          "hits": 832,
+          "recall": 0.9629629629629629
+        },
+        "24": {
+          "positive_examples": 864,
+          "hits": 839,
+          "recall": 0.9710648148148148
+        },
+        "None": {
+          "positive_examples": 144,
+          "hits": 140,
+          "recall": 0.9722222222222222
+        }
+      },
+      "stage": "baseline_clean"
+    },
+    {
+      "threshold": 0.25,
+      "positive_examples": 2736,
+      "negative_hours": 0.043822222222222214,
+      "positive_hits": 2692,
+      "negative_examples": 40,
+      "false_activation_events": 0,
+      "recall_on_reviewed_synthetic": 0.9839181286549707,
+      "false_activation_events_per_hour_on_reviewed_candidates": 0.0,
+      "real_product_acceptance": false,
+      "false_activations_limit_per_hour": null,
+      "source_group_held_out": true,
+      "by_expected": {
+        "小诺小诺": {
+          "positive_examples": 1368,
+          "hits": 1339,
+          "recall": 0.9788011695906432
+        },
+        "康伴康伴": {
+          "positive_examples": 1368,
+          "hits": 1353,
+          "recall": 0.9890350877192983
+        }
+      },
+      "by_scene": {
+        "crowd": {
+          "positive_examples": 648,
+          "hits": 640,
+          "recall": 0.9876543209876543
+        },
+        "market": {
+          "positive_examples": 648,
+          "hits": 639,
+          "recall": 0.9861111111111112
+        },
+        "original": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        },
+        "quiet": {
+          "positive_examples": 108,
+          "hits": 107,
+          "recall": 0.9907407407407407
+        },
+        "tv": {
+          "positive_examples": 648,
+          "hits": 641,
+          "recall": 0.9891975308641975
+        },
+        "white": {
+          "positive_examples": 648,
+          "hits": 629,
+          "recall": 0.970679012345679
+        }
+      },
+      "by_distance_m_simulated": {
+        "1": {
+          "positive_examples": 900,
+          "hits": 893,
+          "recall": 0.9922222222222222
+        },
+        "3": {
+          "positive_examples": 900,
+          "hits": 895,
+          "recall": 0.9944444444444445
+        },
+        "5": {
+          "positive_examples": 900,
+          "hits": 868,
+          "recall": 0.9644444444444444
+        },
+        "None": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        }
+      },
+      "by_snr_db": {
+        "12": {
+          "positive_examples": 864,
+          "hits": 834,
+          "recall": 0.9652777777777778
+        },
+        "18": {
+          "positive_examples": 864,
+          "hits": 858,
+          "recall": 0.9930555555555556
+        },
+        "24": {
+          "positive_examples": 864,
+          "hits": 857,
+          "recall": 0.9918981481481481
+        },
+        "None": {
+          "positive_examples": 144,
+          "hits": 143,
+          "recall": 0.9930555555555556
+        }
+      },
+      "stage": "stage_24db"
+    },
+    {
+      "threshold": 0.25,
+      "positive_examples": 2736,
+      "negative_hours": 0.043822222222222214,
+      "positive_hits": 2701,
+      "negative_examples": 40,
+      "false_activation_events": 0,
+      "recall_on_reviewed_synthetic": 0.9872076023391813,
+      "false_activation_events_per_hour_on_reviewed_candidates": 0.0,
+      "real_product_acceptance": false,
+      "false_activations_limit_per_hour": null,
+      "source_group_held_out": true,
+      "by_expected": {
+        "小诺小诺": {
+          "positive_examples": 1368,
+          "hits": 1341,
+          "recall": 0.9802631578947368
+        },
+        "康伴康伴": {
+          "positive_examples": 1368,
+          "hits": 1360,
+          "recall": 0.9941520467836257
+        }
+      },
+      "by_scene": {
+        "crowd": {
+          "positive_examples": 648,
+          "hits": 640,
+          "recall": 0.9876543209876543
+        },
+        "market": {
+          "positive_examples": 648,
+          "hits": 637,
+          "recall": 0.9830246913580247
+        },
+        "original": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        },
+        "quiet": {
+          "positive_examples": 108,
+          "hits": 108,
+          "recall": 1.0
+        },
+        "tv": {
+          "positive_examples": 648,
+          "hits": 643,
+          "recall": 0.9922839506172839
+        },
+        "white": {
+          "positive_examples": 648,
+          "hits": 637,
+          "recall": 0.9830246913580247
+        }
+      },
+      "by_distance_m_simulated": {
+        "1": {
+          "positive_examples": 900,
+          "hits": 896,
+          "recall": 0.9955555555555555
+        },
+        "3": {
+          "positive_examples": 900,
+          "hits": 895,
+          "recall": 0.9944444444444445
+        },
+        "5": {
+          "positive_examples": 900,
+          "hits": 874,
+          "recall": 0.9711111111111111
+        },
+        "None": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        }
+      },
+      "by_snr_db": {
+        "12": {
+          "positive_examples": 864,
+          "hits": 838,
+          "recall": 0.9699074074074074
+        },
+        "18": {
+          "positive_examples": 864,
+          "hits": 860,
+          "recall": 0.9953703703703703
+        },
+        "24": {
+          "positive_examples": 864,
+          "hits": 859,
+          "recall": 0.9942129629629629
+        },
+        "None": {
+          "positive_examples": 144,
+          "hits": 144,
+          "recall": 1.0
+        }
+      },
+      "stage": "stage_18db"
+    },
+    {
+      "threshold": 0.25,
+      "positive_examples": 2736,
+      "negative_hours": 0.043822222222222214,
+      "positive_hits": 2720,
+      "negative_examples": 40,
+      "false_activation_events": 0,
+      "recall_on_reviewed_synthetic": 0.9941520467836257,
+      "false_activation_events_per_hour_on_reviewed_candidates": 0.0,
+      "real_product_acceptance": false,
+      "false_activations_limit_per_hour": null,
+      "source_group_held_out": true,
+      "by_expected": {
+        "小诺小诺": {
+          "positive_examples": 1368,
+          "hits": 1352,
+          "recall": 0.9883040935672515
+        },
+        "康伴康伴": {
+          "positive_examples": 1368,
+          "hits": 1368,
+          "recall": 1.0
+        }
+      },
+      "by_scene": {
+        "crowd": {
+          "positive_examples": 648,
+          "hits": 645,
+          "recall": 0.9953703703703703
+        },
+        "market": {
+          "positive_examples": 648,
+          "hits": 644,
+          "recall": 0.9938271604938271
+        },
+        "original": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        },
+        "quiet": {
+          "positive_examples": 108,
+          "hits": 108,
+          "recall": 1.0
+        },
+        "tv": {
+          "positive_examples": 648,
+          "hits": 645,
+          "recall": 0.9953703703703703
+        },
+        "white": {
+          "positive_examples": 648,
+          "hits": 642,
+          "recall": 0.9907407407407407
+        }
+      },
+      "by_distance_m_simulated": {
+        "1": {
+          "positive_examples": 900,
+          "hits": 898,
+          "recall": 0.9977777777777778
+        },
+        "3": {
+          "positive_examples": 900,
+          "hits": 896,
+          "recall": 0.9955555555555555
+        },
+        "5": {
+          "positive_examples": 900,
+          "hits": 890,
+          "recall": 0.9888888888888889
+        },
+        "None": {
+          "positive_examples": 36,
+          "hits": 36,
+          "recall": 1.0
+        }
+      },
+      "by_snr_db": {
+        "12": {
+          "positive_examples": 864,
+          "hits": 851,
+          "recall": 0.9849537037037037
+        },
+        "18": {
+          "positive_examples": 864,
+          "hits": 863,
+          "recall": 0.9988425925925926
+        },
+        "24": {
+          "positive_examples": 864,
+          "hits": 862,
+          "recall": 0.9976851851851852
+        },
+        "None": {
+          "positive_examples": 144,
+          "hits": 144,
+          "recall": 1.0
+        }
+      },
+      "stage": "stage_12db"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Preserve model bytes regardless of checkout line-ending settings.
+*.onnx binary
+# Checksums also cover JSON and token/config text; keep their exact bytes.
+tools/kws-training/models/** -text
+*.sh text eol=lf

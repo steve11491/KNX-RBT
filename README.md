@@ -69,6 +69,14 @@ RKNN 运行库与板端组件来源见 `03RK3588/README.md`；工具链（adb/sc
 
 > ⚠️ 许可提示：FunASR 系列模型权重适用 FunASR Model Open Source License（非 Apache/MIT），商用前需法务确认。
 
+## 真人唤醒词语料与合成
+
+本地 CosyVoice 3 的环境安装、录音转换和合成界面入口见 [使用说明](tools/cosyvoice-local/README.md)。在当前工程目录运行 `& .\tools\cosyvoice-local\启动合成界面.ps1`，或双击该目录下的 `启动界面.cmd`。模型权重下载与环境安装分开进行。
+
+按年龄感、性别感和发声方式设计的多特征合成候选，使用独立的 Qwen3-TTS VoiceDesign 环境，批量生成与核听说明见 [Qwen3-TTS 使用说明](tools/qwen3-local/README.md)。
+
+人工确认、负样本、分组划分与干净/24dB/18dB/12dB 分阶段训练见 [KWS 训练说明](tools/kws-training/README.md)。已按用户聊天批量确认完成首轮 400 步开发训练；[模型交接文档](tools/kws-training/HANDOFF.md) 包含推理命令、完整性校验和评测结果，[四阶段 ONNX](tools/kws-training/models/20261209) 已随仓库提供，推荐 `stage_12db`。数据集、训练检查点和缓存不上传。合成开发结果不代表真人产品验收。
+
 ## 版本记录
 
 - 2026-12-02：PC 端 9 模型评测完成（`PLAN.md`）

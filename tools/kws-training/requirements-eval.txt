@@ -1,0 +1,5 @@
+sherpa-onnx==1.12.40
+sherpa-onnx-core==1.12.40
+numpy==1.26.4
+soundfile==0.13.1
+pypinyin==0.55.0

@@ -57,3 +57,29 @@ tools/rk3588_asr/*
 
 # ===== 工作区元数据 =====
 .workbuddy/
+
+# CosyVoice 本地依赖、模型和运行日志
+tools/CosyVoice/
+tools/cosyvoice-local/runtime/
+tools/qwen3-local/.venv/
+tools/qwen3-local/runtime/
+tools/qwen3-local/models/
+tools/kws-augment/backgrounds/
+tools/kws-augment/runtime/
+tools/kws-augment/__pycache__/
+tools/kws-training/.venv/
+tools/kws-training/runtime/
+tools/kws-training/__pycache__/
+tools/kws-training/trainable-model/
+tools/kws-training/linux-runtime/
+tools/kws-training/.venv-wsl/
+tools/kws-training/icefall/
+tools/kws-training/results/**/*.zip
+tools/kws-training/results/**/*.zip.part
+
+# 本地真人录音、合成及增强数据集不上传
+/raw音频/
+# 本机评测明细、含检查点的大包；公开交接结果放在 models/20261209
+tools/kws-training/results/
+# Office 临时锁文件
+~$*

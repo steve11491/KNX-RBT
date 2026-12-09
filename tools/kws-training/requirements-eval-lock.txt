@@ -1,0 +1,7 @@
+cffi==2.1.1
+numpy==1.26.4
+pycparser==3.11
+pypinyin==0.55.0
+sherpa-onnx==1.12.40
+sherpa-onnx-core==1.12.40
+soundfile==0.13.1

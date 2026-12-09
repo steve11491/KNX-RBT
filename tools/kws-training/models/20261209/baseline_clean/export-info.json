@@ -1,0 +1,18 @@
+{
+  "checkpoint": "not-distributed:baseline_clean/best.pt",
+  "checkpoint_sha256": "4794534efc8239a2e86e4ff9955dbe602a1ddf0e940bd1ad68a2245daa555b8b",
+  "onnx_format_check": "passed",
+  "pytorch_onnx_cpu_comparison": "passed",
+  "encoder_max_absolute_error": 9.5367431640625e-06,
+  "decoder_max_absolute_error": 4.76837158203125e-07,
+  "joiner_max_absolute_error": 6.67572021484375e-06,
+  "files": {
+    "encoder-trained-chunk-8-left-64.onnx": "33ce74e99d437f6efd49bef4c3f03dcff089ac6d9a609f011b86a2d3fcdf541a",
+    "decoder-trained-chunk-8-left-64.onnx": "c2fa36183b3e636354805d54513f82cc9a7bc6bc69ddf58f4f27b7a655d9dc2a",
+    "joiner-trained-chunk-8-left-64.onnx": "dda8aa6551737d00a468eedebf70e6b09a2dad0132b72eb394a5b47432813f50"
+  },
+  "deployed": false,
+  "stage": "baseline_clean",
+  "training_date": "2026-12-09",
+  "development_candidate": false
+}
