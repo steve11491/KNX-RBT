@@ -209,8 +209,6 @@ rknn_init() → rknn_query(RKNN_QUERY_SDK_VERSION)
 | Python | 3.8 或 3.10 |
 | 依赖 | `onnx`, `onnxruntime`, `torch`, `PyYAML`, `numpy` |
 
-**注意**：Windows 本机无法直接安装 rknn-toolkit2；需要 Linux 物理机、虚拟机或 Docker。本项目本机无 Docker 且 WSL 被安全策略拦截，因此这一步未实操。
-
 ### 4.2 安装包来源
 
 三个 whl 已定位到 ModelScope `csukuangfj/2025-10-14`：
