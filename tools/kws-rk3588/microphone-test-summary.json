@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "device": "10.17.16.254:5555",
+  "usb_audio_device": "UGREEN CM564 USB Audio",
+  "alsa_card_at_test": 4,
+  "alsa_pcm_device": 0,
+  "capture_hz": 48000,
+  "channels": 1,
+  "model_hz": 16000,
+  "provider": "cpu",
+  "threads": 2,
+  "threshold": 0.25,
+  "human_reported_test_done": true,
+  "observation_scope": "initial_user_confirmed_snapshot_not_cumulative_session_total",
+  "observed_wake_events": 6,
+  "observed_counts": {
+    "小诺小诺": 3,
+    "康伴康伴": 3
+  },
+  "observed_audio_seconds": {
+    "小诺小诺": [
+      18.56,
+      22.56,
+      27.36
+    ],
+    "康伴康伴": [
+      20.16,
+      24.0,
+      28.64
+    ]
+  },
+  "actual_utterance_attempt_count": null,
+  "recall": null,
+  "real_product_acceptance": false,
+  "maximum_observed_peak": 0.99609,
+  "maximum_observed_clipped_fraction": 0.0,
+  "latest_observed_processing_rtf": 0.1589,
+  "raw_audio_saved_by_live_process": false,
+  "probe_recording_saved_separately": true,
+  "default_test_duration_seconds": 900,
+  "native_usb_microphone_ready": true,
+  "android_microphone_apk_integrated": false,
+  "source_log_sha256": "cd64cf683d017736ef6cfd66679ebb1075528c9f483f64d7a051f659fb3dd493",
+  "later_session_snapshot": {
+    "observed_wake_events": 14,
+    "observed_counts": {
+      "小诺小诺": 7,
+      "康伴康伴": 7
+    },
+    "source_log_sha256": "7db88b8acb9e733833ff88d1b574c4d117f5a95a705f0962d5c6e33b4f0f0604"
+  }
+}

@@ -83,3 +83,16 @@ tools/kws-training/results/**/*.zip.part
 tools/kws-training/results/
 # Office 临时锁文件
 ~$*
+tools/kws-rk3588/runtime/
+tools/kws-android/runtime/
+
+# 本地六功能指令合成、特征缓存及复核模型
+tools/local-commands/runtime/
+/音频/本地功能/合成声音/六功能_20261211/
+tools/kws-augment/backgrounds-extension-20261211/
+/音频/本地功能/合成声音/场景距离补充43728条_20261211/
+/音频/本地功能/合成声音/当前训练集_合成年龄为主_无0dB_20261211/
+/音频/本地功能/历史排除/
+tools/local-commands/active-dataset.json
+/音频/本地功能/合成声音/合成年龄人声_多噪声多距离_33660条_20261211/
+/音频/本地功能/合成声音/当前训练集_6至30dB_20261211/

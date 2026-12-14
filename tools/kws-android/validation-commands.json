@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-11",
+  "package": "com.knx.wakeupdemo",
+  "version": "0.2.0-debug",
+  "apk_bytes": 80090683,
+  "apk_sha256": "0adc460f396e0a938e34e7b9bb5d2b8d145a8e345415dc91be31f7b78c2d2952",
+  "signature_v2_v3_verified": true,
+  "same_signing_certificate_as_0_1_0": true,
+  "certificate_sha256": "38aedcebf914c7342fe5a7e40b576eef5ca66cf33f9f202d3b945a8650b5fd29",
+  "apk_crc_and_assets_verified": true,
+  "command_model": {
+    "revision": "positive-snr-designed-primary-v3",
+    "source_checkpoint_sha256": "30a8e4b01eebc9c4c229b500c0e41cdb2d742bf13358f5b8abd381178e68b632",
+    "encoder_sha256": "ed3a0b6b1c0edf879ad9b11b1af5a0e6ab5db9205f891f668f8b0e6c6326e34e",
+    "frontend_sha256": "7abcbdc5ff9a54e5916b26f242190b0b983597a498b66efd61f781017778a722",
+    "threshold": 0.3,
+    "sample_rate": 16000,
+    "max_seconds": 8,
+    "classes": [
+      {
+        "id": 0,
+        "key": "blood_pressure",
+        "label": "测量血压",
+        "phrases": [
+          "测量血压",
+          "帮我测量血压"
+        ]
+      },
+      {
+        "id": 1,
+        "key": "blood_glucose",
+        "label": "测量血糖",
+        "phrases": [
+          "测量血糖",
+          "帮我测量血糖"
+        ]
+      },
+      {
+        "id": 2,
+        "key": "body_fat",
+        "label": "测量体脂",
+        "phrases": [
+          "测量体脂",
+          "帮我测量体脂率"
+        ]
+      },
+      {
+        "id": 3,
+        "key": "waist",
+        "label": "测量腰围",
+        "phrases": [
+          "测量腰围",
+          "帮我测量腰围"
+        ]
+      },
+      {
+        "id": 4,
+        "key": "blood_oxygen",
+        "label": "测量血氧",
+        "phrases": [
+          "测量血氧",
+          "帮我测量血氧"
+        ]
+      },
+      {
+        "id": 5,
+        "key": "ecg",
+        "label": "测量心电图",
+        "phrases": [
+          "测量心电图",
+          "检测心率"
+        ]
+      },
+      {
+        "id": 6,
+        "key": "unknown",
+        "label": "非指令",
+        "phrases": []
+      }
+    ],
+    "excluded_snr_db": [
+      -6,
+      0
+    ],
+    "onnx_opset": 17,
+    "export_max_probability_error": 1.7881393432617188e-07,
+    "files": {
+      "commands.onnx": "2ef772bf483eb05aefddc1c6bf7f76cd5a3f7825b8067a67d755105b4e79b773",
+      "mel_filters.bin": "4f2701b1d287d74a0dc9871026e9519d98cb76426615f2539b0d151a0ae4ec2e"
+    }
+  },
+  "desktop_parity_samples": 33,
+  "desktop_labels_match_reference": true,
+  "desktop_max_mel_error": 3.1828880310058594e-05,
+  "desktop_max_probability_error": 2.980232238769531e-07,
+  "desktop_silence_rejected": true,
+  "endpointing_host_regression": "passed: weak speech, stationary noise timeout, speech+noise, duration cap, single impulse",
+  "android_install": "passed: 0.2.0 same-signature replacement",
+  "android_native_replay": "passed: 34/34 match desktop reference",
+  "android_usb_microphone_flow": "passed: actual USB route, start/stop/restart, direct command wait and timeout return",
+  "android_ui_inspection": "passed",
+  "connection_issue": null,
+  "raw_audio_saved": false,
+  "measurement_hardware_triggered": false,
+  "real_product_acceptance": false,
+  "scope": "Installed APK and Android JNI file replay, USB routing and UI controls; live spoken robustness remains for user testing",
+  "device_serial": "10.17.20.114:5555",
+  "device_model": "ZC-3588A",
+  "android_version": "12",
+  "android_replay_max_probability_error": 2.384185791015625e-07,
+  "android_replay_mean_inference_ms": 237.3968227941176,
+  "history_preserved_across_update": true,
+  "preserved_wake_counts": {
+    "小诺小诺": 52,
+    "康伴康伴": 26
+  },
+  "usb_input": "USB-Audio - UGREEN CM564 USB Audio",
+  "installed_model_sha256": {
+    "encoder-trained-chunk-8-left-64.onnx": "f04a5ad2f6999cb62f5415680ee53fea364c227d92fe633e1f471a3d0a1ed6ed",
+    "decoder-trained-chunk-8-left-64.onnx": "0aaa6b24f99d20c06802afde576f46fd556e5d14bfb95eb734ecf902086cb037",
+    "joiner-trained-chunk-8-left-64.onnx": "a9ffd8de0bf9ab5c1eaf9ec4cdad549334738bc11960c73420765cc74aab73b4",
+    "commands.onnx": "2ef772bf483eb05aefddc1c6bf7f76cd5a3f7825b8067a67d755105b4e79b773",
+    "mel_filters.bin": "4f2701b1d287d74a0dc9871026e9519d98cb76426615f2539b0d151a0ae4ec2e"
+  },
+  "listening_left_enabled": true,
+  "live_spoken_command_accuracy": "not_measured"
+}
