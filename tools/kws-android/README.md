@@ -2,6 +2,24 @@
 
 当前板端 **0.3.1** 的源码、安装包与验收步骤见 [唤醒后录音交接](HANDOFF.md)。以下为历史 0.2.0 分类试验记录。
 
+## 当前 APK 源码入口（0.3.1）
+
+本目录包含 Android App 的 Java、JNI C、Manifest、界面资源及构建脚本。源码位于 `app/` 和本目录的 `.c` 文件中；`runtime/` 是本机构建缓存和运行产物。
+
+| 内容 | 源码入口 |
+|---|---|
+| 触屏界面、按钮与录音回听 | [MainActivity.java](app/java/com/knx/wakeupdemo/MainActivity.java) |
+| USB 麦克风采集、后台监听与唤醒流程 | [WakeService.java](app/java/com/knx/wakeupdemo/WakeService.java) |
+| 唤醒后录音缓冲与 WAV 保存 | [WakeClip.java](app/java/com/knx/wakeupdemo/WakeClip.java) |
+| 唤醒模型加载与 JNI 接口 | [ModelFiles.java](app/java/com/knx/wakeupdemo/ModelFiles.java)、[NativeKws.java](app/java/com/knx/wakeupdemo/NativeKws.java)、[native_bridge.c](native_bridge.c) |
+| 权限、服务与界面资源 | [AndroidManifest.xml](app/AndroidManifest.xml)、[资源目录](app/res/) |
+| 工具准备与 APK 构建 | [prepare_tools.py](prepare_tools.py)、[build.py](build.py) |
+| APK 内置的唤醒模型 | [stage_12db](../kws-training/models/20261209/stage_12db/) |
+
+本工程使用官方 SDK/NDK 工具和 `build.py` 构建，没有 Gradle 工程文件。新电脑先按 [交接文档的构建步骤](HANDOFF.md#构建) 准备依赖，再在 Linux/WSL 的仓库根目录运行 `python3 tools/kws-android/build.py`。依赖工具需另行下载；训练数据和原调试签名不随源码提供。
+
+## 历史 0.2.0 分类试验
+
 0.2.0 在既有 RK3588 Android USB 麦克风唤醒 App 上增加六类测量指令识别。包名仍为 `com.knx.wakeupdemo`，应用名称仍为“康伴语音唤醒”，复用原签名覆盖升级。
 
 **0.2.0 已覆盖安装到 10.17.20.114 的 ZC-3588A / Android 12，并保持监听。** 板端 34 条文件回放全部匹配电脑参考结果，平均推理约 237 ms；已确认 UGREEN CM564 USB 输入路由，验证开始、停止、重启及指令等待超时返回。原有“小诺小诺”52 次、“康伴康伴”26 次及历史时间保留。尚未统计现场真人指令识别率。历史 `validation.json` 与 `docs/screenshot.png` 对应 0.1.0；新版报告为 `validation-commands.json`，截图为 `docs/commands-screenshot.png`。
