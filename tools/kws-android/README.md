@@ -16,7 +16,7 @@
 | 工具准备与 APK 构建 | [prepare_tools.py](prepare_tools.py)、[build.py](build.py) |
 | APK 内置的唤醒模型 | [stage_12db](../kws-training/models/20261209/stage_12db/) |
 
-本工程使用官方 SDK/NDK 工具和 `build.py` 构建，没有 Gradle 工程文件。新电脑先按 [交接文档的构建步骤](HANDOFF.md#构建) 准备依赖，再在 Linux/WSL 的仓库根目录运行 `python3 tools/kws-android/build.py`。依赖工具需另行下载；训练数据和原调试签名不随源码提供。
+本工程现已提供标准 Gradle Kotlin DSL 配置、Wrapper 和 CMake 构建。**Android Studio 请打开 `tools/kws-android`**，先运行 `python prepare_gradle.py` 准备原生依赖，再按 [Gradle 构建说明](GRADLE.md) 同步并构建。根配置见 [build.gradle.kts](build.gradle.kts)，App 配置见 [app/build.gradle.kts](app/build.gradle.kts)。原 `build.py` 构建入口继续保留；训练数据和原调试签名不随源码提供。
 
 ## 历史 0.2.0 分类试验
 

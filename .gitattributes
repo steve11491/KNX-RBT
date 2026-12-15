@@ -3,3 +3,6 @@
 # Checksums also cover JSON and token/config text; keep their exact bytes.
 tools/kws-training/models/** -text
 *.sh text eol=lf
+tools/kws-android/gradlew text eol=lf
+tools/kws-android/gradlew.bat text eol=crlf
+tools/kws-android/gradle/wrapper/gradle-wrapper.jar binary

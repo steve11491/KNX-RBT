@@ -20,6 +20,8 @@
 
 ## 构建
 
+已补充 Android Studio / Gradle 工程，推荐新环境按 [GRADLE.md](GRADLE.md) 构建：打开 `tools/kws-android`，运行 `python prepare_gradle.py`，安装指定 SDK/NDK/CMake 后执行 `gradlew.bat :app:assembleDebug`（Windows）或 `./gradlew :app:assembleDebug`（Linux）。以下保留原 `build.py` 路线说明。
+
 在 Linux 或 WSL 中，从仓库根目录运行 `python3 tools/kws-android/prepare_tools.py`，准备 Android SDK 和 Corretto JDK 17。按 [RK3588 构建说明](../kws-rk3588/README.md) 准备 NDK r27c、Sherpa 1.12.40 C API 头文件及 arm64 动态库。构建脚本读取 `tools/kws-rk3588/runtime/sherpa-c-api.h`、`runtime/bundle/lib/` 和 `runtime/android-ndk-r27c/`。模型位于仓库已有的 `tools/kws-training/models/20261209/stage_12db/`，若仓库使用 Git LFS，先运行 `git lfs pull` 获取模型实体。
 
 运行 `python3 tools/kws-android/build.py` 将在本地 `tools/kws-android/runtime/` 生成签名 APK 与校验文件。测试签名、板端录音、训练样本和运行缓存留在本地。新环境自动生成的调试签名只适用于新装，覆盖已有装机需通过安全渠道取得原签名。

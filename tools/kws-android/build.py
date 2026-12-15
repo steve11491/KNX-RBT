@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import tarfile
 import zipfile
+import xml.etree.ElementTree as ET
 
 HERE=Path(__file__).resolve().parent
 RUNTIME=HERE/'runtime'
@@ -62,7 +63,17 @@ def main():
         '-L'+str(BOARD/'runtime/bundle/lib'),'-lsherpa-onnx-c-api',
         '-Wl,-soname,libknx-kws.so','-Wl,--build-id=sha1','-o',BUILD/'lib/libknx-kws.so')
     run(sdk/'aapt2','compile','--dir',HERE/'app/res','-o',BUILD/'resources.zip')
-    run(sdk/'aapt2','link','-o',BUILD/'base.apk','--manifest',HERE/'app/AndroidManifest.xml','-I',sdk/'android.jar',
+    # The shared manifest follows AGP 8's namespace convention; aapt2 alone needs these attributes.
+    android_ns='http://schemas.android.com/apk/res/android'
+    ET.register_namespace('android',android_ns)
+    manifest=ET.parse(HERE/'app/AndroidManifest.xml')
+    element=manifest.getroot();element.set('package','com.knx.wakeupdemo')
+    element.set('{'+android_ns+'}versionCode','20261214');element.set('{'+android_ns+'}versionName','0.3.1')
+    ET.SubElement(element,'uses-sdk',{'{'+android_ns+'}minSdkVersion':'24','{'+android_ns+'}targetSdkVersion':'32'})
+    element.find('application').set('{'+android_ns+'}debuggable','true')
+    element.find('application').set('{'+android_ns+'}extractNativeLibs','true')
+    manifest.write(BUILD/'AndroidManifest.xml',encoding='utf-8',xml_declaration=True)
+    run(sdk/'aapt2','link','-o',BUILD/'base.apk','--manifest',BUILD/'AndroidManifest.xml','-I',sdk/'android.jar',
         '--java',BUILD/'generated','-A',BUILD/'assets',BUILD/'resources.zip')
     sources=sorted((HERE/'app/java').rglob('*.java'))+sorted((BUILD/'generated').rglob('*.java'))
     run(java/'javac','-J-Xmx512m','-encoding','UTF-8','--release','8','-classpath',sdk/'android.jar','-d',BUILD/'classes',*sources)
